@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Swarangi Vedpathak, software and AI engineer</title>
-<meta name="claude:search" content="A one-page developer portfolio for a software and AI engineer, covering work experience, projects, research papers, teaching and skills. Visitors can search every line of the page from a command palette, sweep a cursor through a particle field of skills, and watch animated project diagrams. Bold poster look in cobalt, lime and deep indigo with giant stretchy variable type. Also called a personal website, resume site or engineering portfolio.">
+<meta name="claude:search" content="A one-page developer portfolio for a software and AI engineer, covering work experience, projects, research papers, skills and education. Visitors can search every line of the page from a command palette, sweep a cursor through a particle field of skills, and watch animated project diagrams. Bold poster look in cobalt, lime and deep indigo with giant stretchy variable type. Also called a personal website, resume site or engineering portfolio.">
 <meta name="description" content="Swarangi Vedpathak is a software and AI engineer and MEng ECE (Co-op) student at the University of Waterloo, with 2.5 years at Nomura building Java/Spring services, React UIs and RAG systems.">
 <meta name="theme-color" content="#2430e0">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232430e0'/%3E%3Ctext x='32' y='46' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='40' text-anchor='middle' fill='%23d4ff3a'%3ES%3C/text%3E%3C/svg%3E">
@@ -81,7 +81,7 @@ html.cc .cur{display:block}html.cc .ring{display:grid}html.cc,html.cc *{cursor:n
 <header class="nav" data-tone="blue">
   <a class="mark" href="#top" data-cursor="Top">Swarangi Vedpathak</a>
   <nav class="links" aria-label="Sections">
-    <a href="#work">Work</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#teaching">Teaching</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    <a href="#work">Work</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
   </nav>
   <span class="clock" aria-label="Local time in Waterloo"><span id="clock">Waterloo</span></span>
   <button class="nav-ask" type="button" data-open-pal data-cursor="Ask" aria-label="Search my portfolio"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.6-4.6"/></svg><span class="t">Ask</span><kbd class="k">⌘K</kbd></button>
@@ -91,7 +91,7 @@ html.cc .cur{display:block}html.cc .ring{display:grid}html.cc,html.cc *{cursor:n
 <div class="menu" id="menu" hidden data-lenis-prevent role="dialog" aria-modal="true" aria-label="Site menu">
   <button class="menu-btn menu-close" type="button" id="menuClose" style="display:inline-flex">Close</button>
   <nav aria-label="Sections">
-    <a href="#work">Work</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#teaching">Teaching</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    <a href="#work">Work</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
   </nav>
   <div class="menu-foot" id="menuFoot"><a href="https://www.linkedin.com/in/swarangi-vedpathak-b281a8179/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/swarangi1908" target="_blank" rel="noopener">GitHub</a></div>
 </div>
@@ -393,66 +393,6 @@ html.cc .cur{display:block}html.cc .ring{display:grid}html.cc,html.cc *{cursor:n
 </section>
 
 <style>
-.t-row{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,8fr);gap:16px clamp(28px,5vw,72px);padding:clamp(28px,4vw,52px) 0;border-top:1.5px solid var(--ink)}
-.t-row:last-child{border-bottom:1.5px solid var(--ink)}
-.yr{font:800 clamp(46px,7.4vw,118px)/.84 var(--disp);font-variation-settings:'wdth' 66;color:var(--blue);margin:0;letter-spacing:-.02em;transition:font-variation-settings .7s var(--ease)}
-.t-row:hover .yr{font-variation-settings:'wdth' 128}
-.t-row h3{font:800 clamp(26px,2.6vw,36px)/1.02 var(--disp);font-variation-settings:'wdth' 88;margin:0 0 8px}
-.t-row .org{margin:0 0 10px;color:var(--mute);font-weight:600}
-.t-row ul{list-style:none;margin:0;padding:0}
-.t-row li{padding:10px 0;font-size:clamp(17px,1.3vw,19px);border-radius:2px}
-@media (max-width:640px){.t-row{grid-template-columns:1fr}}
-</style>
-<section id="teaching" class="band" data-tone="paper" aria-labelledby="teach-h">
-  <div class="wrap">
-    <header class="sec-head">
-      <h2 id="teach-h" class="big" data-w="56,118">Teaching</h2>
-      <p class="sec-note" data-chunk>I like helping people get unstuck, whether that means debugging their code or working through a concept that hasn’t clicked yet.</p>
-    </header>
-    <div class="t-list">
-      <article class="t-row" data-src="Teaching: Kakushin hackathon mentor">
-        <p class="yr">2025</p>
-        <div>
-          <h3>Technical mentor</h3>
-          <p class="org">Kakushin, Nomura’s flagship hackathon, Mumbai</p>
-          <ul>
-            <li data-chunk>Mentored student teams through 24-hour hackathon sprints on Python framework and API choices, scoping a viable MVP, and deploying in restricted cloud environments, while leaving creative ownership with the team.</li>
-            <li data-chunk>Debugged student code under tight deadlines, from data processing and state management to environment configuration on Nomura’s locked-down AWS setup.</li>
-          </ul>
-        </div>
-      </article>
-      <article class="t-row" data-src="Teaching: Microsoft Learn Student Ambassador">
-        <p class="yr">2023</p>
-        <div>
-          <h3>Microsoft Learn Student Ambassador</h3>
-          <p class="org">Remote, Aug 2023 – Jan 2024</p>
-          <ul><li data-chunk>Completed Azure and AI learning paths and ran technical learning sessions on Microsoft tools for the student developer community.</li></ul>
-        </div>
-      </article>
-      <article class="t-row" data-src="Teaching: TA, Cloud Computing">
-        <p class="yr">2023</p>
-        <div>
-          <h3>Teaching Assistant, Cloud Computing</h3>
-          <p class="org">University of Mumbai, Sep – Dec 2023</p>
-          <ul>
-            <li data-chunk>Designed industry-oriented AWS lab assignments for 60+ students, turning cloud concepts into structured, hands-on exercises.</li>
-            <li data-chunk>Helped students debug, solve technical problems and understand cloud workflows and service integration; graded assignments and linked the labs to industry use cases.</li>
-          </ul>
-        </div>
-      </article>
-      <article class="t-row" data-src="Teaching: Angel Xpress Foundation volunteer">
-        <p class="yr">2021</p>
-        <div>
-          <h3>Teaching volunteer</h3>
-          <p class="org">Angel Xpress Foundation, Jun – Nov 2021</p>
-          <ul><li data-chunk>Taught 40+ hours of science and mathematics to Grade 10 students from underprivileged communities, adapting each explanation to the student and working step by step through quantitative problems.</li></ul>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<style>
 .sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:48px clamp(32px,4vw,64px)}
 .sk-group h3{font:800 26px/1 var(--disp);font-variation-settings:'wdth' 112;color:var(--lime);margin:0 0 18px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -727,8 +667,8 @@ $$('.chip').forEach(c=>{
 
 /* ---------- command palette ---------- */
 const pal=$('#pal'), q=$('#q'), res=$('#res'), pmeta=$('#pmeta');
-const SUGG=['RAG','Java and Spring','React','MCP','Testing','AWS','Teaching','Papers'];
-const SECS=[['#work','Go to Work','work experience job nomura career'],['#projects','Go to Projects','project built build'],['#research','Go to Research','research paper publication ieee'],['#teaching','Go to Teaching','teaching mentor ta volunteer'],['#skills','Go to Skills','skill stack tech technology tool'],['#education','Go to Education','education degree university waterloo mumbai certification'],['#contact','Go to Contact','contact reach touch hire hiring coop job role interview']];
+const SUGG=['RAG','Java and Spring','React','MCP','Testing','AWS','Papers','Docker'];
+const SECS=[['#work','Go to Work','work experience job nomura career'],['#projects','Go to Projects','project built build'],['#research','Go to Research','research paper publication ieee'],['#skills','Go to Skills','skill stack tech technology tool'],['#education','Go to Education','education degree university waterloo mumbai certification'],['#contact','Go to Contact','contact reach touch hire hiring coop job role interview']];
 const ACTS=[
   ...(CONTACT_EMAIL?[{label:'Copy my email address',kind:'Action',kw:'email mail copy contact reach address',run:copyEmail},{label:'Email me about a co-op role',kind:'Link',kw:'hire hiring coop co op job role interview recruit email opportunity',href:`mailto:${CONTACT_EMAIL}?subject=Co-op%20role`}]:[]),
   {label:'Message me on LinkedIn',kind:'Link',kw:'linkedin profile social connect message contact hire hiring coop job role interview recruit email',href:LI},
@@ -742,7 +682,7 @@ function run(){
   if(!v){
     html+=`<li class="sugg" role="presentation"><p>Try one of these</p><div>${SUGG.map(s=>`<button type="button" class="sg" data-s="${esc(s)}">${esc(s)}</button>`).join('')}</div></li>`;
     ACTS.forEach(a=>items.push({a}));
-    pmeta.textContent=`Search all ${N} lines of my work, projects, research and teaching. The ranking (BM25) runs in your browser.`;
+    pmeta.textContent=`Search all ${N} lines of my work, projects, research and education. The ranking (BM25) runs in your browser.`;
   } else {
     const t0=performance.now();
     const query=qOverride&&v===qOverride.label?qOverride.q:v;
@@ -750,7 +690,7 @@ function run(){
     hits.forEach(h=>items.push({h,terms}));
     acts.forEach(a=>items.push({a}));
     const ms=performance.now()-t0;
-    pmeta.textContent=hits.length?`${hits.length} of ${N} lines match, ranked in ${ms<1?ms.toFixed(2):ms.toFixed(1)} ms. Pick one to jump to it.`:(fromChip?`${v} is on my skills list, but no line on this page goes into detail about it yet.`:acts.length?`No lines mention “${v}”, but one of these should help.`:`No lines match “${v}”. Try a skill like React, or a topic like testing or teaching.`);
+    pmeta.textContent=hits.length?`${hits.length} of ${N} lines match, ranked in ${ms<1?ms.toFixed(2):ms.toFixed(1)} ms. Pick one to jump to it.`:(fromChip?`${v} is on my skills list, but no line on this page goes into detail about it yet.`:acts.length?`No lines mention “${v}”, but one of these should help.`:`No lines match “${v}”. Try a skill like React, or a topic like testing or research.`);
   }
   html+=items.map((it,i)=>it.a
     ?`<li class="r" role="option" id="o${i}" data-i="${i}"><span class="src">${esc(it.a.kind)}</span><span class="txt">${esc(it.a.label)}</span></li>`
@@ -816,7 +756,7 @@ document.addEventListener('keydown',e=>{
 });
 
 /* hero ask: typewriter of example questions */
-const EX=['How did you use RAG at Nomura?','Java and Spring','What have you taught?','Tell me about MCP','Testing and CI/CD','Vector search'];
+const EX=['How did you use RAG at Nomura?','Java and Spring','Docker and CI/CD','Tell me about MCP','Testing and CI/CD','Vector search'];
 const ph=$('#ph'); let exI=0;
 $('#askHero').addEventListener('click',()=>openPal(EX[exI]));
 if(!RM){
